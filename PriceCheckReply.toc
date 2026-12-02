@@ -1,8 +1,8 @@
-## Interface: 120100, 120105, 50504, 20505, 20506, 16001, 11509
+## Interface: 120100, 120105, 120107, 50504, 20505, 20506, 16001, 11509
 ## Title: PriceCheck Reply
 ## Notes: Answers friends and guild mates who ask "?pc" or "?" with an item link, with its price from TSM or Auctionator. Type /pricereply.
 ## Author: Archdude
-## Version: 1.4.2
+## Version: 1.4.3
 ## OptionalDeps: TradeSkillMaster, Auctionator, Craftonomics
 ## SavedVariables: PriceCheckReplyDB, PriceCheckReplyWhatsNew
 ## IconTexture: Interface\Icons\INV_Misc_Coin_02

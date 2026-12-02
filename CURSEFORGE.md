@@ -70,19 +70,22 @@ This addon was made with AI.
 
 ## B. Upload File form
 
-**File:** `dist\PriceCheckReply-1.4.2.zip`
+**File:** `dist\PriceCheckReply-1.4.3.zip`
 
 **Display name**
 ```
-PriceCheck Reply 1.4.2
+PriceCheck Reply 1.4.3
 ```
 
 **Release type:** `Release`
 
-**Game versions:** Retail `12.1.0` and `12.1.5`, Mists of Pandaria Classic `5.5.4`, TBC Anniversary `2.5.5` and `2.5.6`, WoW Forever `1.60.1`, Classic Era `1.15.9` (covers Season of Discovery).
+**Game versions:** Retail `12.1.0`, `12.1.5` and `12.1.7`, Mists of Pandaria Classic `5.5.4`, TBC Anniversary `2.5.5` and `2.5.6`, WoW Forever `1.60.1`, Classic Era `1.15.9` (covers Season of Discovery).
 
 **Changelog** (paste only the newest part; paste older parts too if they never went up)
 ```markdown
+1.4.3
+- Updated for Retail patch 12.1.7.
+
 1.4.2
 - Fixed: stays quietly out of the way in Retail dungeons, raids and battlegrounds when the game hides chat from addons, without errors or unnecessary background work.
 

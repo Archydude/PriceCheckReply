@@ -2,10 +2,13 @@
 ArchdudeWhatsNew:Register("PriceCheckReply", {
 	title = "PriceCheck Reply",
 	icon = "Interface\\Icons\\INV_Misc_Coin_02",
-	version = "1.4.2",
+	version = "1.4.3",
 	seen = "PriceCheckReplyWhatsNew",
 	saved = { "PriceCheckReplyDB" },
 	changes = {
+		{ "1.4.3",
+			"Updated for Retail patch 12.1.7.",
+		},
 		{ "1.4.2",
 			"Fixed: stays quietly out of the way in Retail dungeons, raids and battlegrounds when the game hides chat from addons, without errors or unnecessary background work.",
 		},
@@ -41,9 +44,6 @@ ArchdudeWhatsNew:Register("PriceCheckReply", {
 		},
 		{ "1.1.2",
 			"Fixed: on WoW Forever, guild, officer, party and raid requests caused an \"action blocked\" error and got no answer. Forever's realms don't let addons write in chat, so on realms like that those requests are now answered by whisper. Each player there with the addon whispers the asker, since the addons can't agree on one answerer. Where the realm allows addon chat, nothing changes.",
-		},
-		{ "1.1.1",
-			"Works on every version of WoW again: Retail, Mists of Pandaria Classic, TBC Anniversary, WoW Forever and Classic Era.",
 		},
 	},
 })

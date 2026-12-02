@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.3
+- Updated for Retail patch 12.1.7.
+
 ## 1.4.2
 - Fixed: stays quietly out of the way in Retail dungeons, raids and battlegrounds when the game hides chat from addons, without errors or unnecessary background work.
 
