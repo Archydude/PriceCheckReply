@@ -79,7 +79,7 @@ PriceCheck Reply 1.4.3
 
 **Release type:** `Release`
 
-**Game versions:** Retail `12.1.0`, `12.1.5` and `12.1.7`, Mists of Pandaria Classic `5.5.4`, TBC Anniversary `2.5.5` and `2.5.6`, WoW Forever `1.60.1`, Classic Era `1.15.9` (covers Season of Discovery).
+**Game versions:** Retail `12.1.7`, Mists of Pandaria Classic `5.5.4`, TBC Anniversary `2.5.6`, WoW Forever `1.60.1`, Classic Era `1.15.9` (covers Season of Discovery).
 
 **Changelog** (paste only the newest part; paste older parts too if they never went up)
 ```markdown
